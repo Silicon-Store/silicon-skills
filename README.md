@@ -1,5 +1,9 @@
 # Silicon Skills
 
+> **🚧 Under active development — not yet complete.** This is a work in progress:
+> the skills, commands, and sign-in flow may change, and some features aren't
+> wired up yet. Not production-ready.
+
 Shopping skills for **Claude Code, Cursor, Codex, and 12+ agents** — find,
 compare, and look up products across hundreds of stores, right inside your agent.
 Powered by the [Silicon CLI](https://github.com/silicon-store/silicon-cli).
